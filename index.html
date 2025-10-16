@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script><!--defer is used so that js file will load when the html file load completely-->
+
+</head>
+<body>
+     
+    <!--First Heading-->
+    <h1 id="main-heading">TO-DO APP</h1>
+ 
+
+   <div class="grid-container"><!--This is the container that wraps everything the form and the list of to-dos.-->
+    <!--Its used to collect the users to-do item.-->
+        <!--For Input the tasts-->
+        <input id="todo-input" type="text" placeholder="Write anything and hit enter to add" autocomplete="off"><!--id="todo-input" → gives a unique ID so JavaScript can select it later.-->
+        <input id="todo-date" type="date">
+        <button class="btn-todo" onclick="addTodo();">ADD</button><!--Usually triggers the form submission-->
+    </div>
+    <div class="todo-container ">
+        
+    </div>   <!--all the todo list are shown-->>
+   
+</body>
+</html>
